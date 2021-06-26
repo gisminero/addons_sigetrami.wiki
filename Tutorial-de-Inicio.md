@@ -17,8 +17,21 @@ En Windows se encuentra en el directorio principal de la instalacion de odoo, Ej
 En el archivo configuración, agregar el nuevo directorio agregando lo a la clave **addons**, por ejemplo en Ubuntu 20 quedaria: addons_path = /opt/odoo/odoo/addons, /opt/odoo/odoo/addons_sigetrami
 No se debe remover el addons por defecto, solo agregar el nuevo directorio.
 
-# Instalación de Módulos SIGETRAMI
+# Módulos SIGETRAMI
+La aplicación SIGETRAMI, se corresponde con una serie de módulos que cumplen diferentes funciones y se encuentran relacionados, mediante dependencias.
+Los módulos pueden agruparse en dos grandes grupos USUARIOS y CONFIGURACIÓN:
+
+USUARIOS 
+GEPROMI: Módulo base, que provee menús y accesos principales a la aplicación.
+EXPEDIENTES:
+
+ 
+
+## Instalación de Módulos SIGETRAMI
 Los módulos, deben ser copiados en el direcorio addons_sigetrami, se deberá reiniciar el servicio que corre el servidor odoo y luego ingresar a la aplicación como super administrador para instalar mediante el gestor de aplicaciones.
+
+## Orden de Instalación
+Al instalar 
 
 # Adecuación de estilos (css)
 Por el momento solo debió adecuarse el color principal de la aplicación, afecta color de barra de navegación principal, botones activos, y color de fuente activa.
