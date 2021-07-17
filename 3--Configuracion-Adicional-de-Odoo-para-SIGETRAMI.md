@@ -1,4 +1,4 @@
-#Cambiar el nombre del avisador de mensajes BOOT Odoo por SIGETRAMI Odoo
+# Cambiar el nombre del avisador de mensajes BOOT Odoo por SIGETRAMI Odoo
 
 Acceder a la configuracion de Usuarios y filtrar "Usuarios Inactivos"
 Buscar ODOOBoot y cambiar el nombre.
